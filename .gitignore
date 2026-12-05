@@ -1,0 +1,12 @@
+target/
+**/target/
+data/
+*.db
+*.db-shm
+*.db-wal
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store

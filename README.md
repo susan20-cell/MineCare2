@@ -69,7 +69,6 @@ git branch -M main
 git remote add origin https://github.com/TU-USUARIO/MineCare.git
 git push -u origin main
 ```
-Reemplaza `TU-USUARIO` por tu usuario real de GitHub. No subas contraseñas, tokens ni bases de datos con datos reales.
 
 ## Estructura
 ```text

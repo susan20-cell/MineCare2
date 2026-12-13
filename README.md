@@ -66,7 +66,7 @@ git init
 git add .
 git commit -m "feat: implementa sistema adaptativo MineCare"
 git branch -M main
-git remote add origin https://github.com/TU-USUARIO/MineCare.git
+git remote add origin https://github.com/susan-cell/MineCare.git
 git push -u origin main
 ```
 
